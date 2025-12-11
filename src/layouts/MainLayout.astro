@@ -1,0 +1,44 @@
+---
+import "../styles/global.css";
+import Navbar from "../components/Navbar.astro";
+import Hero from "../components/Hero.astro";
+import Tech from "../components/TechStack.astro";
+const { title = "My Portfolio" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  
+  <body class="bg-slate-950 text-slate-200 font-sans antialiased min-h-screen flex flex-col overflow-x-hidden">
+    <Navbar />
+
+    <Hero />
+
+    <Tech />
+
+    <div class="h-[500px] flex items-center justify-center text-slate 700 font-mono">
+      [PROJECT SECTION COMING SOON...]
+    </div>
+
+    <div class="h-[1000px] flex items-start justify-center pt-20 border-t border-slate-800">
+        <p class="text-slate-600 font-mono">
+        ▼ Scroll ke bawah untuk melihat efek Navbar Glassmorphism ▼
+        </p>
+    </div>
+
+    <main class="flex-grow w-full">
+        <slot /> 
+    </main>
+
+  </body>
+</html>

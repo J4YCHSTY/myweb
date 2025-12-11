@@ -1,0 +1,25 @@
+---
+const navbar = [
+    {name: "About", href: "#about"},
+    {name: "Skills", href: "#skills"},
+    {name: "Projects", href: "#projects"}
+]
+---
+
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-white">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="#" class="text-xl font-bold font-mono tracking-lighter text-cyan-400 hover:text-cyan-300 transition">
+            &lt;IZMIL/&gt;
+        </a>
+        <ul class="hidden md:flex gap-8">
+            {navbar.map((link) => (
+                <li>
+                    <a href={link.href} class="text-sm font-medium text-slate-400 hover:text-white transition duration-300">
+                        {link.name}
+                    </a>
+                </li>
+            ))}
+        </ul>
+        <a href="#contact" class="hidden md:inline-block px-4 py-2 text-xs font-bold text-slate-950 bg-white rounded hover:bg-cyan-400 transition transform hover:scale-105">Wanna Talk?</a>
+    </div>
+</nav>
