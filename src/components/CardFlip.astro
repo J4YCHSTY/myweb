@@ -1,0 +1,46 @@
+---
+
+---
+
+<script>
+      // Kita cari semua elemen yang punya kelas "tilt-card"
+      const cards = document.querySelectorAll('.tilt-card');
+
+      cards.forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          // Mengambil posisi elemen card
+          // @ts-ignore
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left; // Posisi X mouse dalam card
+          const y = e.clientY - rect.top;  // Posisi Y mouse dalam card
+
+          // Menghitung rotasi (Makin ke pinggir, makin miring)
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          
+          const rotateX = ((y - centerY) / centerY) * -10; 
+          const rotateY = ((x - centerX) / centerX) * 10;
+
+          // Terapkan transformasi CSS
+          // @ts-ignore
+          card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+        });
+
+        // Saat mouse keluar, kembalikan posisi semula
+        card.addEventListener('mouseleave', () => {
+          // @ts-ignore
+          card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale3d(1, 1, 1)';
+          // @ts-ignore
+          card.style.transition = 'transform 0.5s ease';
+        });
+
+        // Hapus transisi lambat saat mouse masuk (agar responsif)
+        card.addEventListener('mouseenter', () => {
+          // @ts-ignore
+          card.style.transition = 'none';
+        });
+      });
+    </script>
+
+  </body>
+</html>

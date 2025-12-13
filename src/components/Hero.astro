@@ -1,5 +1,6 @@
 ---
-
+import TypewriterTitle from './TypeWriter.jsx';
+import TypewriterApp from './TypewriterApp.jsx';
 ---
 
 
@@ -15,18 +16,18 @@
             Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">Izmil Musyaffa Rachman</span>.
         </h1>
 
-        <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-            I Can Make Your Frontend Thinks Like Backend :)
+        <div class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+            <span class="text-slate-200">I Can Make Your App dengan </span>
             <br class="hidden md:block"/>
-            I LOVE <span class="text-slate-200 font-semibold">Python</span> dan Modern Looks <span class="text-slate-200 font-semibold">Website</span>.
-        </p>
+            I LOVE <span class="font-bold font-mono text-2xl ml-2"><TypewriterTitle client:load /></span>dan Modern Looks <span class="font-mono text-2xl text-slate-200 font-semibold ml-2"><TypewriterApp client:load /></span>
+        </div>
 
         <div class="flex flex-col md:flex-row gap-4">
-        <a href="#projects" class="px-8 py-3 bg-cyan-500 text-slate-950 font-bold rounded hover:bg-cyan-400 hover:scale-105 transition transform duration-200">
+        <a href="#projects" class="px-8 py-3 bg-cyan-500 text-slate-950 font-bold rounded border border-transparent hover:bg-black hover:text-green-400 hover:border-green-400 hover:shadow-[0_0_20px_rgba(74,222,128,0.5)] transition-all duration-300 transform hover:-translate-y-1">
             Lihat Project
         </a>
-
-        <a href="#contact" class="px-8 py-3 border border-slate-700 text-slate-300 font-medium rounded hover:border-white hover:text-white transition duration-200">
+    
+        <a href="#contact" class="px-8 py-3 border border-slate-700 text-slate-300 font-medium rounded hover:bg-black hover:text-green-400 hover:border-green-400 hover:shadow-[0_0_20px_rgba(74,222,128,0.5)] transition-all duration-300 transform hover:-translate-y-1">
             Hubungi Saya
         </a>
     </div>
