@@ -32,3 +32,13 @@ import TypewriterApp from './TypewriterApp.jsx';
     </div>
 
 </section>
+
+<script>
+  const heroContactBtn = document.querySelector('a[href="#contact"]');
+  if (heroContactBtn) {
+    heroContactBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.dispatchEvent(new Event('open-contact-modal'));
+    });
+  }
+</script>

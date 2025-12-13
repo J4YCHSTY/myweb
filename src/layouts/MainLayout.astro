@@ -6,6 +6,7 @@ import Tech from "../components/TechStack.astro";
 import Projects from "../components/Projects.astro";
 import Footer from "../components/Footer.astro";
 import CardFlip from "../components/CardFlip.astro";
+import ContactModal from "../components/Contact.jsx";
 const { title = "My Portfolio" } = Astro.props;
 ---
 
@@ -34,6 +35,8 @@ const { title = "My Portfolio" } = Astro.props;
     <Footer />
 
     <CardFlip />
+    
+    <ContactModal client:load />
 
   </body>
 </html>

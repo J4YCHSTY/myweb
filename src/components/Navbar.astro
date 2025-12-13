@@ -20,6 +20,20 @@ const navbar = [
                 </li>
             ))}
         </ul>
-        <a href="#contact" class="hidden md:inline-block px-4 py-2 text-xs font-bold text-slate-950 bg-white rounded hover:bg-cyan-400 transition transform hover:scale-105">Wanna Talk?</a>
+        <a id="contact" href="#contact" class="hidden md:inline-block px-4 py-2 text-xs font-bold text-slate-950 bg-white rounded hover:bg-cyan-400 transition transform hover:scale-105">Wanna Talk?</a>
     </div>
 </nav>
+
+<script>
+  const contactBtn = document.getElementById('contact');
+  
+  const contactLink = document.querySelector('a[href="#contact"]');
+
+  function openModal(e) {
+    e.preventDefault();
+    window.dispatchEvent(new Event('open-contact-modal'));
+  }
+
+  if (contactBtn) contactBtn.addEventListener('click', openModal);
+  if (contactLink) contactLink.addEventListener('click', openModal);
+</script>
