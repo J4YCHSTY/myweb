@@ -4,6 +4,7 @@ import Navbar from "../components/Navbar.astro";
 import Hero from "../components/Hero.astro";
 import Tech from "../components/TechStack.astro";
 import Projects from "../components/Projects.astro";
+import Footer from "../components/Footer.astro"
 const { title = "My Portfolio" } = Astro.props;
 ---
 
@@ -42,6 +43,8 @@ const { title = "My Portfolio" } = Astro.props;
     <main class="flex-grow w-full">
         <slot /> 
     </main>
+
+    <Footer />
 
   </body>
 </html>
